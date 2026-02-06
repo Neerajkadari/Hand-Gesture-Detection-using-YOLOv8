@@ -5,7 +5,7 @@ from ultralytics import YOLO
 # =====================================================
 # LOAD TRAINED MODEL
 # =====================================================
-MODEL_PATH = "C:\\Users\\neera\\YOLO\\runs\\classify\\gesture_yolo_cls\\weights\\best.pt"
+MODEL_PATH = "best.pt"
 model = YOLO(MODEL_PATH)
 
 print("✅ Model loaded successfully")
@@ -108,3 +108,4 @@ with gr.Blocks(theme=gr.themes.Soft()) as demo:
 # LAUNCH APP
 # =====================================================
 demo.launch()
+
