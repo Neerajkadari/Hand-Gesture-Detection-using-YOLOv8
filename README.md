@@ -69,3 +69,39 @@ OpenCV
 Gradio
 
 PyTorch
+
+🖥️ How It Works (High Level)
+
+Webcam captures live frames
+
+Frames are preprocessed using OpenCV
+
+YOLOv8 model performs gesture classification
+
+Top predicted gesture is selected
+
+Gesture label is drawn on the camera feed
+
+Prediction is displayed in the UI
+
+🎯 Use Cases
+
+Human–Computer Interaction (HCI)
+
+Touchless control systems
+
+Gesture-based automation
+
+Computer vision demos
+
+AI/ML portfolios and interviews
+
+📌 Future Improvements
+
+Prediction smoothing to reduce flickering
+
+Gesture confidence thresholding
+
+Gesture icons or visual indicators
+
+Mobile-optimized UI
